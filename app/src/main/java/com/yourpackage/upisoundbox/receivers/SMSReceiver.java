@@ -7,10 +7,13 @@ import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.telephony.SmsMessage;
 import android.util.Log;
+
 import com.yourpackage.upisoundbox.database.TransactionDatabase;
 import com.yourpackage.upisoundbox.models.Transaction;
+import com.yourpackage.upisoundbox.utils.BankValidator;
 import com.yourpackage.upisoundbox.utils.TTSHelper;
 import com.yourpackage.upisoundbox.utils.UPIParser;
+
 import java.util.concurrent.Executors;
 
 public class SMSReceiver extends BroadcastReceiver {
@@ -36,7 +39,11 @@ public class SMSReceiver extends BroadcastReceiver {
                     String messageBody = smsMessage.getDisplayMessageBody();
 
                     Log.d(TAG, "SMS from: " + sender + ", Message: " + messageBody);
-
+                    // Validate if it's from official bank (sender ends with -S)
+                    if (!BankValidator.isOfficialBankMessage(sender, messageBody)) {
+                        Log.d(TAG, "Not an official bank message from " + sender + ", ignoring");
+                        continue;
+                    }
                     if (UPIParser.isUPIMessage(messageBody)) {
                         processSMSMessage(context, sender, messageBody);
                     }
