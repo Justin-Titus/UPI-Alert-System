@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.yourpackage.upisoundbox"
+    namespace = "com.yourpackage.upialertsystem"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.yourpackage.upisoundbox"
+        applicationId = "com.yourpackage.upialertsystem"
         minSdk = 29
         targetSdk = 34
         versionCode = 1

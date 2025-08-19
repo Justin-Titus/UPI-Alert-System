@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox.adapters;
+package com.yourpackage.upialertsystem.adapters;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -6,8 +6,8 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
-import com.yourpackage.upisoundbox.R;
-import com.yourpackage.upisoundbox.models.Transaction;
+import com.yourpackage.upialertsystem.R;
+import com.yourpackage.upialertsystem.models.Transaction;
 import java.util.ArrayList;
 import java.util.List;
 

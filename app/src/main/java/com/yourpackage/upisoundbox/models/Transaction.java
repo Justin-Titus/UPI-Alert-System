@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox.models;
+package com.yourpackage.upialertsystem.models;
 
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;

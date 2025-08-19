@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox.receivers;
+package com.yourpackage.upialertsystem.receivers;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -8,11 +8,11 @@ import android.os.Bundle;
 import android.telephony.SmsMessage;
 import android.util.Log;
 
-import com.yourpackage.upisoundbox.database.TransactionDatabase;
-import com.yourpackage.upisoundbox.models.Transaction;
-import com.yourpackage.upisoundbox.utils.BankValidator;
-import com.yourpackage.upisoundbox.utils.TTSHelper;
-import com.yourpackage.upisoundbox.utils.UPIParser;
+import com.yourpackage.upialertsystem.database.TransactionDatabase;
+import com.yourpackage.upialertsystem.models.Transaction;
+import com.yourpackage.upialertsystem.utils.BankValidator;
+import com.yourpackage.upialertsystem.utils.TTSHelper;
+import com.yourpackage.upialertsystem.utils.UPIParser;
 
 import java.util.concurrent.Executors;
 

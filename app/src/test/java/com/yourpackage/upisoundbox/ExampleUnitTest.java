@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox;
+package com.yourpackage.upialertsystem;
 
 import org.junit.Test;
 

@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox;
+package com.yourpackage.upialertsystem;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.yourpackage.upisoundbox", appContext.getPackageName());
+        assertEquals("com.yourpackage.upialertsystem", appContext.getPackageName());
     }
 }

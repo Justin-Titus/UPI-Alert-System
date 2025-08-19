@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox.utils;
+package com.yourpackage.upialertsystem.utils;
 
 import android.Manifest;
 import android.app.Activity;

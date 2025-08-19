@@ -1,10 +1,10 @@
-package com.yourpackage.upisoundbox.database;
+package com.yourpackage.upialertsystem.database;
 
 import androidx.lifecycle.LiveData;
 import androidx.room.Dao;
 import androidx.room.Insert;
 import androidx.room.Query;
-import com.yourpackage.upisoundbox.models.Transaction;
+import com.yourpackage.upialertsystem.models.Transaction;
 import java.util.List;
 
 @Dao

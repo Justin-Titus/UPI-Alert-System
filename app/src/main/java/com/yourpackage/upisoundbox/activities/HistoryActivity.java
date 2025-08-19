@@ -1,4 +1,4 @@
-package com.yourpackage.upisoundbox.activities;
+package com.yourpackage.upialertsystem.activities;
 
 import android.os.Bundle;
 import android.widget.Button;
@@ -8,9 +8,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.yourpackage.upisoundbox.R;
-import com.yourpackage.upisoundbox.adapters.TransactionAdapter;
-import com.yourpackage.upisoundbox.database.TransactionDatabase;
+import com.yourpackage.upialertsystem.R;
+import com.yourpackage.upialertsystem.adapters.TransactionAdapter;
+import com.yourpackage.upialertsystem.database.TransactionDatabase;
 
 import java.util.ArrayList;
 import android.view.View;
